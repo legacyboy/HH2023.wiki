@@ -304,3 +304,10 @@ Just like before take alabaster_ssh_key.pub and get it signed. But we are going 
       "principal": "admin",
       "ssh_pub_key":"KEY”
     }
+
+We will get a response back now with our new signed alabaster (admin) key!  
+
+`{`
+    `"ssh_cert": "rsa-sha2-512-cert-v01@openssh.com AAAAIXJzYS1zaGEyLTUxMi1jZXJ0LXYwMUBvcGVuc3NoLmNvbQAAACY2Nzc2NzI5NTg2NDQyNDY0MDkwNTQ1NTQ0MjY0NzgwNDc4NTI0NAAAAAMBAAEAAAGBALveKldzZVBKsFLAe027Cv9OKlM5CdsSJ8ZtOBFsi69USTAqS4+PEB9zZ0JQyAJKQKFdY4HZUbNsK+nXMdJ10rvFs6xrrjpudGE6b9B9TueXkct5TF0eo9EHxfvd8YnCsjfjRF4aALFeEtg2pwW+BzjnwTLxtxEFhPfiafatF3hExJ+Whi16GmArGsr9vb8icPeLoAxwicwIHEaFIp8pkuiirtS76rr4elUdSjqdgXPg2ktuJBmh1Wk37t8Aj+Dhq496/LHGdw3Uzw8gxIO80EcBlv+ifjl5b4WOvnRUgVnBWu7r1MpiwtHfNSIWxNzCvpO4fiNN1Y9XQ38f1MydhTwMyatWf9R3n+JMqEyDUVBA15+R9pNnz9SiLG2cfi7rbBwmV/wKhdzAa15MHM93G2Nk2ITUXeVaMKizSqEKNEmSB276Pl9lw9aONbEZQjOjyWpzGZMNqW24imR6TeAbTtEeZh50Mqg+87aQ75Mt7gD5fHKQu1vAUMx5nrVQ1toWBQAAAAAAAAABAAAAAQAAACRhOGE1Y2IxMC0wNDIwLTQ0YmYtODUyMS0wNGQ4MzY1YzE3NjMAAAAJAAAABWFkbWluAAAAAGWP3TEAAAAAZbTIXQAAAAAAAAASAAAACnBlcm1pdC1wdHkAAAAAAAAAAAAAADMAAAALc3NoLWVkMjU1MTkAAAAgaTYY0wKYmRc8kcdFAf35MzgJGuyr/sEvTCn4/qsIhYcAAABTAAAAC3NzaC1lZDI1NTE5AAAAQAMpT8udyGHrB6A3D0LlK3fw5YjY6tWk70n8IQjrze8leWvEkdIAtxD36EF7N7FqY+PhQdoM50iq3hyWH+d0ygw= ",`
+    `"principal": "admin"`
+`}`
