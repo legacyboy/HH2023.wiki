@@ -311,3 +311,18 @@ We will get a response back now with our new signed alabaster (admin) key!
         "ssh_cert": "rsa-sha2-512-cert-v01@openssh.com 
     AAAAIXJzYS1zaGEyLTUxMi1jZXJ0LXYwMUBvcGVuc3NoLmNvbQAAACY2Nzc2NzI5NTg2N
 
+Set it up just like the previous key, in .ssh with the pub version next to it named correctly. Be mindful of the permissions.  
+
+    ssh [alabaster@ssh-server-vm.santaworkshopgeeseislands.org](mailto:alabaster@ssh-server-vm.santaworkshopgeeseislands.org)
+    cat alabaster_todo.md
+    # Geese Islands IT & Security Todo List
+
+    - [X] Sleigh GPS Upgrade: Integrate the new "Island Hopper" module into Santa's sleigh GPS. Ensure Rudolph's red nose doesn't interfere with the signal.
+    - [X] Reindeer Wi-Fi Antlers: Test out the new Wi-Fi boosting antler extensions on Dasher and Dancer. Perfect for those beach-side internet browsing sessions.
+    - [ ] Palm Tree Server Cooling: Make use of the island's natural shade. Relocate servers under palm trees for optimal cooling. Remember to watch out for falling coconuts!
+    - [ ] Eggnog Firewall: Upgrade the North Pole's firewall to the new EggnogOS version. Ensure it blocks any Grinch-related cyber threats effectively.
+    - [ ] Gingerbread Cookie Cache: Implement a gingerbread cookie caching mechanism to speed up data retrieval times. Don't let Santa eat the cache!
+    - [ ] Toy Workshop VPN: Establish a secure VPN tunnel back to the main toy workshop so the elves can securely access to the toy blueprints.
+    - [ ] Festive 2FA: Roll out the new two-factor authentication system where the second factor is singing a Christmas carol. Jingle Bells is said to be the most secure.
+
+Alabaster is making ‘Gingerbread’.
