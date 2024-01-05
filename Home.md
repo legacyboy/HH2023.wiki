@@ -975,6 +975,9 @@ Our first combo did it.
 
 ## Game Cartridges VOL 1
 
+Island: Misfit Island  
+Location: Tarnished Trove  
+
 Volume 1 requires no magic, and you can play it in the browser.  Just move the bricks to complete the QR code.  
 
 ![image](https://github.com/legacyboy/HH2023/assets/41591561/60caa164-9c5a-4688-b057-5df04def07ca)
@@ -986,6 +989,9 @@ You should never scan strange QR codes, ew.  Who knows where they have been.
 
 
 ## Game Cartridges VOL 2
+
+Island: Pixel Island  
+Location: Driftbit Grotto.  
 
 Volume 2 is tricky.  
 
@@ -1029,6 +1035,9 @@ I wonder what message we could have for Elf the Dwarf?
 ( that is a 0 not an O )
 
 ## Game Cartridges VOL 3
+
+Island: Steampunk Island  
+Location: Rusty Quay  
 
 For volume 3 I did not attack the game directly. Most emulators have the ability to take SAV states of the game so you can revert back to it at any time.  
 
