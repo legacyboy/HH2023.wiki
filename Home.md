@@ -1,5 +1,7 @@
 # Holiday Hack 2023, 6 Geese A-Lei-ing.
 
+I used this writeup as a script to have AI generate a video of it, you can view it [AI Created Video](https://www.youtube.com/watch?v=MgYMmYP3ARU).  It is terribly bad and I am sorry you are watching it.
+
 ## Orientation
 Talk to Jingle Ringford for your introduction, after accessing the terminal for a quick lesson on how to use them and do not forget the fishing pole before you leave.
 To complete the terminal type `answer`.
